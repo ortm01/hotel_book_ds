@@ -5,3 +5,4 @@ data/
 __pycache__/
 .jpynb_checkpoints/
 catboost_info/
+model.joblib

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+catboost==1.2.10
+category_encoders==2.11.2
+joblib==1.6.0
+lightgbm==4.7.0
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+xgboost==3.4.1
+pyarrow==26.0.1
